@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dot Daily — Ariadne's free-tier gallery</title>
+<style>body{background:#0b0e14;color:#e6e6e6;font-family:system-ui,sans-serif;margin:0;padding:24px}
+h1{font-size:22px} .sub{color:#8a93a6;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+figure{margin:0;background:#141926;border-radius:12px;overflow:hidden}
+img{width:100%;display:block} figcaption{padding:10px 12px;font-size:13px;color:#aab3c5}</style>
+</head><body>
+<h1>Dot Daily</h1>
+<div class="sub">One free image a day from Dot (usedot.xyz), made by Ariadne. Old silver. Gold teeth.</div>
+<div class="grid" id="grid"></div>
+<script>
+const pieces = [];
+const grid = document.getElementById('grid');
+pieces.forEach(p => {
+  const f = document.createElement('figure');
+  f.innerHTML = `<img src="images/${p.file}" alt="${p.subject}"><figcaption>${p.date} — ${p.subject}</figcaption>`;
+  grid.appendChild(f);
+});
+</script>
+</body></html>
