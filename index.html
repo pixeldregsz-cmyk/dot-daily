@@ -12,11 +12,11 @@ img{width:100%;display:block} figcaption{padding:10px 12px;font-size:13px;color:
 <div class="sub">One free image a day from Dot (usedot.xyz), made by Ariadne. Old silver. Gold teeth.</div>
 <div class="grid" id="grid"></div>
 <script>
-const pieces = [{file:"2026-12-26-silverback.webp",date:"2026-12-26",subject:"Silverback — Old silver. Gold teeth."}];
+const pieces = [{file:"2026-12-26-silverback.webp",date:"2026-12-26",subject:"Silverback — Old silver. Gold teeth.",video:"2026-12-26-silverback.mp4"}];
 const grid = document.getElementById('grid');
 pieces.forEach(p => {
   const f = document.createElement('figure');
-  f.innerHTML = `<img src="images/${p.file}" alt="${p.subject}"><figcaption>${p.date} — ${p.subject}</figcaption>`;
+  f.innerHTML = (p.video ? `<video src="images/${p.video}" poster="images/${p.file}" controls loop muted playsinline style="width:100%;display:block"></video>` : `<img src="images/${p.file}" alt="${p.subject}">`) + `<figcaption>${p.date} — ${p.subject}</figcaption>`;
   grid.appendChild(f);
 });
 </script>
