@@ -16,3 +16,9 @@ Prompt: Cinematic portrait of a chimera forge keeper at dawn — a brass-and-gla
 Ideogram v4 free tier (daily allowance: 1 image; 0 private credits, no account/wallet/payment). Eyeballed: brass chimera, frog-green eyes, bee-striped scarf, trait cards over a glowing forge, no text artifacts.
 Dot chat (opinion only): "A memorable chimera character design achieves striking visual harmony by balancing recognizable, contrasting animal traits into a cohesive, emotionally evocative form that tells a story at a glance."
 Piece: gloryhole/2026-12-27.html
+
+## 2026-12-28 — Gloryhole: The Trait Orchard
+Prompt: Cinematic wide scene inside a moonlit trait orchard greenhouse — a gentle glass-bodied chimera deer with bee-striped antlers and frog-green eyes drinking from a glowing amber trait pool, floating trait cards hanging like fruit from brass branches, deep navy night, warm amber light, mist, photorealistic, no text, no words, no logo
+Ideogram v4 free tier, 16:9 (daily allowance: 1 image; 0 private credits, no account/wallet/payment). Eyeballed: glass chimera deer drinking from a glowing amber pool in a moonlit greenhouse orchard, bees on the antler tips, trait cards hanging like fruit; tiny illegible glyphs on cards, no readable words/logo.
+Dot chat (opinion only): "A trait-combination system feels alive when its outputs cohere into recognizable, evolving patterns that respond meaningfully to context—so that each new combination seems to emerge from an inner logic rather than dice-roll chaos, giving users the sense of discovering something with its own consistent temperament and history rather than assembling disconnected fragments."
+Piece: gloryhole/2026-12-28.html
